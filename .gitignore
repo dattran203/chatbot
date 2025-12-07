@@ -1,0 +1,16 @@
+# Bỏ qua thư mục môi trường ảo (NẶNG)
+venv/
+backend/venv/
+backend/venv
+
+# Bỏ qua file môi trường (BẢO MẬT)
+backend/.env
+frontend/.env
+
+# Bỏ qua thư viện nodejs (NẶNG)
+frontend/node_modules/
+
+# File rác hệ thống
+__pycache__/
+*.pyc
+.DS_Store
